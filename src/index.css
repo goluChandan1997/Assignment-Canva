@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Card Editor Design System */
+
+@layer base {
+  :root {
+    /* Editor Background & Canvas */
+    --background: 220 13% 95%;
+    --foreground: 220 13% 15%;
+    --canvas: 0 0% 100%;
+    --canvas-grid: 220 13% 92%;
+
+    /* Editor Panels */
+    --panel: 220 15% 18%;
+    --panel-foreground: 220 13% 95%;
+    --panel-border: 220 15% 25%;
+    --panel-accent: 220 15% 22%;
+
+    /* Cards & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 15%;
+    --surface: 220 13% 98%;
+    --surface-foreground: 220 13% 20%;
+
+    /* Popover & Dialogs */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 15%;
+
+    /* Brand Colors */
+    --primary: 240 100% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 240 100% 60%;
+    --primary-glow: 240 100% 85%;
+
+    /* Secondary Actions */
+    --secondary: 220 13% 92%;
+    --secondary-foreground: 220 13% 25%;
+    --secondary-hover: 220 13% 87%;
+
+    /* Muted Elements */
+    --muted: 220 13% 94%;
+    --muted-foreground: 220 13% 45%;
+
+    /* Accent Colors */
+    --accent: 240 100% 96%;
+    --accent-foreground: 240 100% 45%;
+
+    /* States */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 45 100% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Interactive Elements */
+    --border: 220 13% 87%;
+    --input: 220 13% 95%;
+    --ring: 240 100% 65%;
+    --selection: 240 100% 65%;
+    --hover: 220 13% 90%;
+
+    /* Editor Specific */
+    --toolbar: 220 15% 16%;
+    --toolbar-foreground: 220 13% 92%;
+    --handle: 240 100% 65%;
+    --handle-hover: 240 100% 55%;
+    --guideline: 240 100% 70%;
+    --grid: 220 13% 92%;
+
+    /* Shadows & Effects */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-glow: 0 0 20px rgba(96, 165, 250, 0.3);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-surface: linear-gradient(180deg, hsl(var(--surface)), hsl(var(--background)));
+    --gradient-panel: linear-gradient(180deg, hsl(var(--panel)), hsl(var(--panel-accent)));
+
+    /* Animations */
+    --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-medium: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode Editor */
+    --background: 220 15% 12%;
+    --foreground: 220 13% 95%;
+    --canvas: 220 15% 18%;
+    --canvas-grid: 220 15% 15%;
+
+    /* Dark Panels */
+    --panel: 220 15% 8%;
+    --panel-foreground: 220 13% 92%;
+    --panel-border: 220 15% 15%;
+    --panel-accent: 220 15% 12%;
+
+    /* Dark Cards */
+    --card: 220 15% 15%;
+    --card-foreground: 220 13% 92%;
+    --surface: 220 15% 10%;
+    --surface-foreground: 220 13% 85%;
+
+    --popover: 220 15% 15%;
+    --popover-foreground: 220 13% 92%;
+
+    /* Dark Brand */
+    --primary: 240 100% 70%;
+    --primary-foreground: 220 15% 8%;
+    --primary-hover: 240 100% 75%;
+    --primary-glow: 240 100% 25%;
+
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 220 13% 85%;
+    --secondary-hover: 220 15% 25%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 13% 65%;
+
+    --accent: 240 100% 20%;
+    --accent-foreground: 240 100% 80%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 18%;
+    --ring: 240 100% 70%;
+    --selection: 240 100% 70%;
+    --hover: 220 15% 15%;
+
+    /* Dark Editor */
+    --toolbar: 220 15% 6%;
+    --toolbar-foreground: 220 13% 90%;
+    --handle: 240 100% 70%;
+    --handle-hover: 240 100% 75%;
+    --guideline: 240 100% 60%;
+    --grid: 220 15% 15%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Canvas Editor Styles */
+  .editor-canvas {
+    background: hsl(var(--canvas));
+    box-shadow: var(--shadow-lg);
+  }
+
+  .editor-panel {
+    background: hsl(var(--panel));
+    border-color: hsl(var(--panel-border));
+  }
+
+  .editor-toolbar {
+    background: hsl(var(--toolbar));
+    color: hsl(var(--toolbar-foreground));
+  }
+
+  .element-handle {
+    background: hsl(var(--handle));
+    border: 2px solid hsl(var(--canvas));
+  }
+
+  .element-handle:hover {
+    background: hsl(var(--handle-hover));
+  }
+
+  .selection-outline {
+    stroke: hsl(var(--selection));
+    stroke-width: 2;
+    fill: none;
+  }
+
+  .guideline {
+    stroke: hsl(var(--guideline));
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+  }
+
+  /* Smooth transitions */
+  * {
+    transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
